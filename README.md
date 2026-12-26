@@ -81,7 +81,5 @@ Development will continue regardless of whether donations are received, so pleas
 That said, I do want to mention that your kind generosity boosts my motivation and could potentially lead to the development of new features.<br>
 
 - Ko-fi: ttps://ko-fi.com/hinatyustudio
-- BTC : 32J66dfWi9dqqWHS2RYR9rFCUNBL88vgUR
-- ETH: 0xaE5D5b3e8E865B2bA676a24eF41d5f4CBD315978
 
 -----
